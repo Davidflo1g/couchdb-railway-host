@@ -1,3 +1,7 @@
 FROM couchdb:3.3
-VOLUME /opt/couchdb/data
+
+# Expose the CouchDB default port
 EXPOSE 5984
+
+# Start CouchDB normally
+CMD ["couchdb"]
